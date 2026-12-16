@@ -10,13 +10,26 @@
 
 ## 👋 About me
 
+<table width="100%">
+<tr><td>
 I keep live entertainment attractions and factory automation running. I also build web apps to solve problems I run into.
+</td></tr>
+</table>
 
 ## ⚡ What I do
 
-| Automation | ELV and safety | Electronics |
-| :--- | :--- | :--- |
-| PLC and ladder logic<br>SCADA<br>VFDs and motors<br>Sensors and actuators | CCTV<br>Access control<br>Fail-safe interlocks | Microcontrollers<br>PCB design<br>C++ |
+<table width="100%">
+<tr>
+<th width="33%">⚙️ Automation</th>
+<th width="33%">🛡️ ELV and safety</th>
+<th width="33%">🔌 Electronics</th>
+</tr>
+<tr>
+<td valign="top">PLC and ladder logic<br>SCADA<br>VFDs and motors<br>Sensors and actuators</td>
+<td valign="top">CCTV<br>Access control<br>Fail-safe interlocks</td>
+<td valign="top">Microcontrollers<br>PCB design<br>C++</td>
+</tr>
+</table>
 
 ## 🧰 Toolbox
 
@@ -33,13 +46,27 @@ I keep live entertainment attractions and factory automation running. I also bui
 
 ## 🚀 Things I've built
 
-| Project | What it is | Built with |
-| :--- | :--- | :--- |
-| [**Portfolio**](https://www.akhan.xyz) | My personal site | Three.js, GSAP |
-| **Spare parts inventory** | Stock tracking for spare parts | JavaScript |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>🌐 Portfolio</h3>
+My personal site.<br><br>
+<code>Three.js</code> <code>GSAP</code><br><br>
+<a href="https://www.akhan.xyz"><b>Visit site →</b></a>
+</td>
+<td width="50%" valign="top">
+<h3>📦 Spare parts inventory</h3>
+Stock tracking for spare parts.<br><br>
+<code>JavaScript</code><br><br>
+<i>Private project</i>
+</td>
+</tr>
+</table>
 
 ## 🎓 Background
 
-- **B.Sc. Electronics Engineering**
-- **Registered Engineer**, Pakistan Engineering Council
-- **Languages:** English, Urdu, Pashto, Arabic
+<table width="100%">
+<tr><th align="left">Education</th><td>B.Sc. Electronics Engineering</td></tr>
+<tr><th align="left">Registration</th><td>Registered Engineer, Pakistan Engineering Council</td></tr>
+<tr><th align="left">Languages</th><td>English, Urdu, Pashto, Arabic</td></tr>
+</table>
