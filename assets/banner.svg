@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Arsalan Khan, Electronics Engineer, Saudi Arabia">
+  <rect width="1200" height="300" rx="16" fill="#0f131c"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" stroke-linejoin="round">
+    <path d="M1200 60H1050l-40 40H880"/><path d="M1200 230H1080l-50-50H930l-30 30H800"/>
+    <path d="M960 0v40l-40 40H790"/><path d="M1100 300v-30l-40-40"/>
+  </g>
+  <g fill="none" stroke="#ff7a2f" stroke-width="3" stroke-linejoin="round">
+    <path d="M1200 140H1020l-40-40H860l-30 30H760"/>
+  </g>
+  <g fill="#ff7a2f"><circle cx="760" cy="130" r="7"/><circle cx="980" cy="100" r="5"/></g>
+  <g fill="#ffffff" fill-opacity=".5"><circle cx="880" cy="100" r="5"/><circle cx="800" cy="210" r="5"/><circle cx="790" cy="80" r="5"/><circle cx="1060" cy="230" r="5"/></g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="70" y="135" font-size="64" font-weight="700" fill="#ffffff">Arsalan Khan</text>
+    <text x="72" y="185" font-size="28" fill="#ff9a5c">Electronics Engineer · Saudi Arabia</text>
+    <text x="72" y="228" font-size="21" fill="#9aa4b5">Automation · ELV &amp; Safety · Electronics · Web</text>
+  </g>
+</svg>
