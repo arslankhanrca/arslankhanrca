@@ -8,7 +8,7 @@
 
 </div>
 
-## 👋 About me
+## About me
 
 <table width="100%">
 <tr><td>
@@ -16,13 +16,13 @@ I keep live entertainment attractions and factory automation running. I also bui
 </td></tr>
 </table>
 
-## ⚡ What I do
+## What I do
 
 <table width="100%">
 <tr>
-<th width="33%">⚙️ Automation</th>
-<th width="33%">🛡️ ELV and safety</th>
-<th width="33%">🔌 Electronics</th>
+<th width="33%"> Automation</th>
+<th width="33%"> ELV and safety</th>
+<th width="33%"> Electronics</th>
 </tr>
 <tr>
 <td valign="top">PLC and ladder logic<br>SCADA<br>VFDs and motors<br>Sensors and actuators</td>
@@ -31,7 +31,7 @@ I keep live entertainment attractions and factory automation running. I also bui
 </tr>
 </table>
 
-## 🧰 Toolbox
+## Toolbox
 
 **Engineering**<br>
 ![PLC and SCADA](https://img.shields.io/badge/PLC%20%26%20SCADA-1f2937?style=flat-square)
@@ -44,7 +44,7 @@ I keep live entertainment attractions and factory automation running. I also bui
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 🚀 Things I've built
+## Things I've built
 
 <table width="100%">
 <tr>
@@ -58,12 +58,11 @@ My personal site.<br><br>
 <h3>📦 Spare parts inventory</h3>
 Stock tracking for spare parts.<br><br>
 <code>JavaScript</code><br><br>
-<i>Private project</i>
 </td>
 </tr>
 </table>
 
-## 🎓 Background
+## Background
 
 <table width="100%">
 <tr><th align="left">Education</th><td>B.Sc. Electronics Engineering</td></tr>
