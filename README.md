@@ -49,13 +49,13 @@ I keep live entertainment attractions and factory automation running. I also bui
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3>🌐 Portfolio</h3>
+<h3>Portfolio</h3>
 My personal site.<br><br>
 <code>Three.js</code> <code>GSAP</code><br><br>
 <a href="https://www.akhan.xyz"><b>Visit site →</b></a>
 </td>
 <td width="50%" valign="top">
-<h3>📦 Spare parts inventory</h3>
+<h3>Spare parts inventory</h3>
 Stock tracking for spare parts.<br><br>
 <code>JavaScript</code><br><br>
 </td>
